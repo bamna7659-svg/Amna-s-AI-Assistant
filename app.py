@@ -33,7 +33,7 @@ if api_key:
         # Bot response
         try:
             response = client.chat.completions.create(
-                model="llama-3.3-70b-versatile",
+                model="openai/gpt-oss-120b",
                 messages=st.session_state.messages
             )
             reply = response.choices[0].message.content
